@@ -1,0 +1,11 @@
+com\comcast\crm\contacttest22\CreateContectTest.class
+com\comcast\crm\orgtest\DeleteOrgTest.class
+com\comcast\crm\contacttest22\CreateContectWithOrgTest.class
+com\comcast\crm\contacttest22\createContectWithSupportDataTest.class
+com\comcast\crm\orgtest\createOrgWithPhoneNumberTest.class
+practive\test\invoiceTest.class
+com\comcast\crm\contacttest\CreateContectTest.class
+com\comcast\crm\orgtest\CreateOrganizationTest1.class
+com\comcast\crm\orgtest\CreateOrganizationWithIndustriesTest.class
+practive\test\CaptureTimeSpamp.class
+practive\test\SearchContactTest.class
